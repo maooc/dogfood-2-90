@@ -1,6 +1,8 @@
-# Seedance 素材库
+# Kimi 模型实现 - Seedance 素材库
 
 一个专为内容团队设计的本地素材管理桌面软件，采用 Python + PySide6 开发。
+
+> 这是 Kimi 模型的实现版本。
 
 ## 功能特性
 
